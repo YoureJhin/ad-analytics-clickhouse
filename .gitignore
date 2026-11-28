@@ -1,0 +1,9 @@
+# Локальные настройки доступа к ClickHouse
+.env
+.env.*
+!.env.example
+
+# Локальные служебные файлы
+__pycache__/
+.DS_Store
+Thumbs.db
