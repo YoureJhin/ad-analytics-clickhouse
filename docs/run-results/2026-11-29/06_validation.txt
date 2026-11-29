@@ -1,0 +1,47 @@
+   ┌─table_name─────┬─rows_count─┐
+1. │ campaigns      │          6 │
+2. │ raw_ads_events │      36000 │
+3. │ campaign_kpi   │        120 │
+4. │ channels       │          4 │
+   └────────────────┴────────────┘
+   ┌─event_type─┬─events_count─┐
+1. │ click      │          871 │
+2. │ conversion │          110 │
+3. │ impression │        35019 │
+   └────────────┴──────────────┘
+   ┌─campaign_count─┬─device_count─┬─country_count─┬─start_date─┬───end_date─┐
+1. │              6 │            3 │             4 │ 2026-11-01 │ 2026-11-20 │
+   └────────────────┴──────────────┴───────────────┴────────────┴────────────┘
+   ┌─source_events─┬─mart_events─┬─counts_match─┐
+1. │         36000 │       36000 │            1 │
+   └───────────────┴─────────────┴──────────────┘
+   ┌─raw_spend─┬─mart_spend─┬─raw_revenue─┬─mart_revenue─┐
+1. │    389526 │     389526 │      356113 │       356113 │
+   └───────────┴────────────┴─────────────┴──────────────┘
+   ┌─zero_impressions─┬─zero_clicks─┬─zero_conversions─┬─zero_spend─┐
+1. │                0 │           5 │               48 │          5 │
+   └──────────────────┴─────────────┴──────────────────┴────────────┘
+   ┌─minimum_counts_check─┐
+1. │                    0 │
+   └──────────────────────┘
+   ┌─event_values_check─┐
+1. │                  0 │
+   └────────────────────┘
+   ┌─uniqueness_check─┐
+1. │                0 │
+   └──────────────────┘
+   ┌─campaign_reference_check─┐
+1. │                        0 │
+   └──────────────────────────┘
+   ┌─event_reference_check─┐
+1. │                     0 │
+   └───────────────────────┘
+   ┌─nonnegative_values_check─┐
+1. │                        0 │
+   └──────────────────────────┘
+   ┌─grain_check─┐
+1. │           0 │
+   └─────────────┘
+   ┌─kpi_formula_check─┐
+1. │                 0 │
+   └───────────────────┘

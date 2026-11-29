@@ -4,6 +4,7 @@
 !.env.example
 
 # Локальные служебные файлы
+/run-results/
 __pycache__/
 .DS_Store
 Thumbs.db
